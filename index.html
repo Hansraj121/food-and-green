@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Food & Green — Rooted in Soil</title>
+  <meta name="description" content="Food & Green — organic farm-to-table South Asian restaurant. Farm tours, seasonal menu, Bamboo Chicken." />
+  <style>
+    :root{
+      --bg:#fbfbf8;
+      --card:#ffffff;
+      --accent:#2f6f3e;
+      --muted:#6b6b60;
+      --warm:#d9c6a3;
+      --radius:12px;
+      --maxw:1100px;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    html,body{height:100%;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;color:#132217;background:var(--bg);-webkit-font-smoothing:antialiased}
+    a{color:inherit;text-decoration:none}
+    .container{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+    header{position:sticky;top:0;backdrop-filter:blur(6px);background:rgba(255,255,255,.85);border-bottom:1px solid rgba(0,0,0,.05);z-index:100}
+    nav{height:72px;display:flex;align-items:center;justify-content:space-between}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:44px;height:44px;border-radius:8px;background:linear-gradient(180deg, #84b07a, #2f6f3e);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:18px}
+    .site-name{font-weight:700}
+    .nav-links{display:flex;gap:16px;align-items:center}
+    .cta{background:var(--accent);color:#fff;padding:8px 12px;border-radius:10px;font-weight:600}
+    main{padding-top:22px;padding-bottom:60px}
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;padding:36px 0}
+    .headline{font-size:clamp(26px,4.4vw,44px);line-height:1.02;color:#0f2a18;margin-bottom:8px}
+    .lead{color:var(--muted);margin-bottom:18px}
+    .hero-buttons{display:flex;gap:12px;flex-wrap:wrap}
+    .card{background:var(--card);border-radius:var(--radius);padding:18px;border:1px solid rgba(0,0,0,.04);box-shadow:0 6px 20px rgba(22,33,20,0.03)}
+    .aside{background:linear-gradient(180deg, rgba(47,111,62,0.95), rgba(132,176,122,0.95));color:#fff;padding:20px;border-radius:var(--radius)}
+    .aside h3{margin-bottom:8px}
+    section{padding:28px 0}
+    h2{font-size:20px;margin-bottom:10px}
+    p.small{color:var(--muted);font-size:15px;margin-bottom:10px}
+    .grid{display:grid;gap:14px}
+    .grid.cols-3{grid-template-columns:repeat(3,1fr)}
+    .grid.cols-2{grid-template-columns:repeat(2,1fr)}
+    .feature{padding:16px;border-radius:10px;background:linear-gradient(180deg,#fff,#fbfbf8);border:1px solid rgba(0,0,0,.03)}
+    .menu-cat{margin-bottom:12px}
+    .dish{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px dashed rgba(16,32,18,0.06)}
+    .dish:last-child{border-bottom:none}
+    .experience-list li{margin-bottom:8px;color:var(--muted)}
+    .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}
+    .gallery img{width:100%;height:120px;object-fit:cover;border-radius:8px}
+    form{display:grid;gap:10px}
+    input,textarea,select{padding:10px;border-radius:8px;border:1px solid rgba(0,0,0,.08);font:inherit}
+    textarea{min-height:120px;resize:vertical}
+    footer{padding:26px 0;text-align:center;color:var(--muted);font-size:14px}
+    @media (max-width:920px){
+      .hero{grid-template-columns:1fr;gap:18px}
+      .nav-links{display:none}
+      .mobile-menu{display:block}
+    }
+    .mobile-menu{display:none}
+    .muted{color:var(--muted)}
+    .pill{padding:6px 10px;border-radius:999px;background:var(--warm);font-weight:600}
+    .tag{font-size:13px;color:#fff;background:rgba(0,0,0,.12);padding:6px 8px;border-radius:8px}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <div class="brand">
+          <div class="logo" aria-hidden="true">FG</div>
+          <div>
+            <div class="site-name">Food & Green</div>
+            <div style="font-size:12px;color:var(--muted)">Rooted in Soil</div>
+          </div>
+        </div>
+        <div class="nav-links">
+          <a href="#about">About</a>
+          <a href="#menu">Menu</a>
+          <a href="#farm">Farm Experience</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#contact" class="cta">Reserve</a>
+        </div>
+        <div class="mobile-menu">☰</div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- HERO -->
+    <section class="hero">
+      <div>
+        <h1 class="headline">Organic South Asian food — straight from our farm to your table.</h1>
+        <p class="lead">Food & Green is an organic farm-to-table South Asian restaurant focused on sustainability, authenticity, and immersive farm experiences. Our signature: Bamboo Chicken.</p>
+        <div class="hero-buttons">
+          <a class="cta" href="#contact">Book a table</a>
+          <a href="#farm" style="padding:8px 12px;border-radius:10px;border:1px solid rgba(0,0,0,.06)">Book a farm tour</a>
+          <a href="#menu" style="padding:8px 12px;border-radius:10px;border:1px solid rgba(0,0,0,.06)">See menu</a>
+        </div>
+        <div style="margin-top:18px" class="grid cols-3">
+          <div class="feature"><strong>Sustainability</strong><div class="muted" style="font-size:13px">Eco-farming, edible packaging & zero-waste.</div></div>
+          <div class="feature"><strong>Authenticity</strong><div class="muted" style="font-size:13px">Traditional South Asian recipes & storytelling.</div></div>
+          <div class="feature"><strong>Experience</strong><div class="muted" style="font-size:13px">Farm tours, workshops & events.</div></div>
+        </div>
+      </div>
+      <aside class="aside card">
+        <h3>Quick info</h3>
+        <p style="margin-bottom:8px">Open: 6 days a week — lunch & dinner. Reservations recommended. Live kitchen & farm tours available.</p>
+        <div style="display:flex;gap:8px;flex-wrap:wrap">
+          <div class="pill">Farm-to-table</div>
+          <div class="pill">Seasonal menu</div>
+          <div class="pill">Workshops</div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <h2>About Food & Green</h2>
+      <p class="small">Food & Green is an integrated restaurant & organic farm located in British Columbia. We serve fresh South Asian recipes using produce from our onsite farm and prioritize transparency and community engagement.</p>
+      <div class="grid cols-2" style="margin-top:14px">
+        <div class="card">
+          <h3>Our mission</h3>
+          <p class="muted">To serve organic, fresh South Asian foods directly from farm to table and inspire healthy, sustainable food experiences.</p>
+        </div>
+        <div class="card">
+          <h3>Core values</h3>
+          <ul style="margin-top:8px;color:var(--muted);line-height:1.6">
+            <li>Sustainability & eco-friendly farming</li>
+            <li>Authenticity in recipes & storytelling</li>
+            <li>Transparency & community support</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- MENU -->
+    <section id="menu">
+      <h2>Menu (sample)</h2>
+      <p class="small">Seasonal menu — rotating items depending on harvest. Signature: Bamboo Chicken (tribal-style).</p>
+      <div class="card" style="margin-top:12px">
+        <div class="menu-cat">
+          <strong>Signature</strong>
+          <div class="dish"><div>Bamboo Chicken — tribal-style (signature)</div><div class="muted">$28</div></div>
+        </div>
+        <div class="menu-cat">
+          <strong>Rice & Mains</strong>
+          <div class="dish"><div>Jackfruit Biryani</div><div class="muted">$18</div></div>
+          <div class="dish"><div>Veg Korma (seasonal)</div><div class="muted">$16</div></div>
+          <div class="dish"><div>Millet Chapati platter</div><div class="muted">$14</div></div>
+        </div>
+        <div class="menu-cat">
+          <strong>Starters & Small Plates</strong>
+          <div class="dish"><div>Organic Paneer</div><div class="muted">$9</div></div>
+          <div class="dish"><div>Vegetable Pakora</div><div class="muted">$8</div></div>
+          <div class="dish"><div>Pumpkin Soup</div><div class="muted">$7</div></div>
+        </div>
+        <div class="menu-cat">
+          <strong>Desserts & Drinks</strong>
+          <div class="dish"><div>Kheer</div><div class="muted">$6</div></div>
+          <div class="dish"><div>Tulsi / Masala Tea</div><div class="muted">$4</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FARM EXPERIENCE -->
+    <section id="farm">
+      <h2>Farm Experience</h2>
+      <p class="small">Guided tours, harvesting workshops, school excursions, and a small farm shop selling bamboo products, spices, and sauces. Book a tour or join a workshop for the full farm-to-table story.</p>
+      <div class="grid cols-2" style="margin-top:12px">
+        <div class="card">
+          <h3>What to expect</h3>
+          <ul class="experience-list" style="margin-top:10px">
+            <li>Guided harvest and plant demos</li>
+            <li>Storytelling about dishes and ingredients</li>
+            <li>Hands-on cooking classes (select dates)</li>
+            <li>Farm shop: spices, sauces & eco-gifts</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Events & Workshops</h3>
+          <p class="muted">Seasonal "Harvest Feast" events, cultural nights, and private farm dinners. We partner with local eco-tourism centers for special programming.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery">
+      <h2>Gallery</h2>
+      <div class="gallery" style="margin-top:12px">
+        <img src="https://picsum.photos/seed/veg/800/600" alt="Farm produce">
+        <img src="https://picsum.photos/seed/kitchen/800/600" alt="Open kitchen">
+        <img src="https://picsum.photos/seed/bamboo/800/600" alt="Bamboo cooking">
+        <img src="https://picsum.photos/seed/dish/800/600" alt="Dish plated">
+      </div>
+    </section>
+
+    <!-- CONTACT / BOOKING -->
+    <section id="contact">
+      <h2>Reserve / Contact</h2>
+      <p class="small">Use this form to request a table or a farm tour.</p>
+      <div class="grid cols-2" style="margin-top:12px">
+        <div class="card">
+          <form id="reserveForm" action="https://formspree.io/f/your-form-id" method="POST">
+            <input name="name" placeholder="Full name" required>
+            <input name="email" placeholder="Email" type="email" required>
+            <div style="display:flex;gap:8px">
+              <input name="date" type="date" required style="flex:1">
+              <select name="type" required style="flex:1">
+                <option value="">Select</option>
+                <option>Table reservation</option>
+                <option>Farm tour</option>
+                <option>Workshop</option>
+              </select>
+            </div>
+            <textarea name="notes" placeholder="Requests (dietary, accessibility, group size)"></textarea>
+            <button class="cta" type="submit" style="width:160px">Send request</button>
+            <div id="formStatus" style="color:green;margin-top:8px;font-size:13px"></div>
+          </form>
+        </div>
+        <div class="card">
+          <h3>Visit / Location</h3>
+          <p class="muted">Primary location and operations are planned for British Columbia (Whistler / Vancouver area). Exact address and farm details will be published after final setup.</p>
+          <div style="margin-top:10px;border-radius:8px;overflow:hidden;border:1px solid rgba(0,0,0,.06)">
+            <img src="https://picsum.photos/seed/map/800/300" alt="map placeholder" style="width:100%;display:block">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BUSINESS SNAPSHOT -->
+    <section>
+      <div class="card">
+        <h3>Business snapshot</h3>
+        <div style="display:flex;gap:18px;margin-top:8px;flex-wrap:wrap">
+          <div><strong>Model:</strong><div class="muted">Private limited company</div></div>
+          <div><strong>Open:</strong><div class="muted">6 days / week (lunch + dinner)</div></div>
+          <div><strong>Signature:</strong><div class="muted">Bamboo Chicken</div></div>
+          <div><strong>Focus:</strong><div class="muted">Farm tours, workshops, eco-packaging.</div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <small>© <span id="year"></span> Food & Green — Rooted in Soil</small>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const form = document.getElementById('reserveForm');
+    const status = document.getElementById('formStatus');
+    form.addEventListener('submit', (e)=>{
+      status.style.color = 'green';
+      status.textContent = 'Request sent — we will contact you via email (demo).';
+    });
+    document.querySelector('.mobile-menu')?.addEventListener('click', ()=>{
+      const el = document.querySelector('.nav-links');
+      if(el) el.style.display = el.style.display === 'flex' ? 'none' : 'flex';
+    });
+  </script>
+</body>
+</html>
